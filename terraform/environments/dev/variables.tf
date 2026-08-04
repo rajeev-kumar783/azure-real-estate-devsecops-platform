@@ -12,3 +12,11 @@ variable "tags" {
   description = "Resource Tags"
   type        = map(string)
 }
+
+variable "virtual_network_name" {
+  type = string
+}
+
+variable "address_space" {
+  type = list(string)
+}
