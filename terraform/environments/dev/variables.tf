@@ -20,3 +20,12 @@ variable "virtual_network_name" {
 variable "address_space" {
   type = list(string)
 }
+
+variable "subnets" {
+
+  type = map(object({
+    name             = string
+    address_prefixes = list(string)
+  }))
+
+}
